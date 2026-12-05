@@ -1,0 +1,11 @@
+instance/
+.idea/
+.venv/
+venv/
+__pycache__/
+.envinstance/
+.idea/
+.venv/
+venv/
+__pycache__/
+.env
